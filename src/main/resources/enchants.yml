@@ -1,0 +1,110 @@
+unexamined:
+  name: "&e{tier} Unexamined Enchant"
+  lore:
+    - "&7A mysterious unexamined enchantment."
+    - "&7Tier: {tier}"
+    - "&7Put this into the Examine GUI to reveal a random enchant."
+
+enchants:
+  arcane-harvest:
+    id: arcane-harvest
+    display-name: "&5Arcane Harvest"
+    max-level: 4
+    item:
+      material: BLAZE_POWDER
+      display: "&5Arcane Harvest Gem"
+    chance:
+      1: 0.15
+      2: 0.30
+      3: 0.50
+      4: 0.75
+    radius: 3
+    examined-lore:
+      - "&7Enchantment: {name}"
+      - "&7Level: {level}"
+      - "&7Success chance: {chance}%"
+    allowed-apply:
+      - hoe
+      - pickaxe
+      - axe
+      - sword
+      - fishing_rod
+    applied-format: "&7{name} {level}"
+
+  arcane-speed:
+    id: arcane-speed
+    display-name: "&bArcane Speed"
+    max-level: 3
+    item:
+      material: FEATHER
+      display: "&bArcane Speed Gem"
+    chance:
+      1: 0.20
+      2: 0.40
+      3: 0.60
+    radius: 0
+    examined-lore:
+      - "&7Enchantment: {name}"
+      - "&7Level: {level}"
+      - "&7Success chance: {chance}%"
+    allowed-apply:
+      - boots
+      - any
+    applied-format: "&7{name} {level}"
+
+tiers:
+  stone:
+    display-name: "&7Stone"
+    lore:
+      - "&fTier: Stone"
+      - "&7Applies to: Stone tools, Chainmail armor"
+  iron:
+    display-name: "&fIron"
+    lore:
+      - "&fTier: Iron"
+      - "&7Applies to: Iron tools/armor"
+  diamond:
+    display-name: "&bDiamond"
+    lore:
+      - "&fTier: Diamond"
+      - "&7Applies to: Diamond tools/armor"
+  netherite:
+    display-name: "&6Netherite"
+    lore:
+      - "&fTier: Netherite"
+      - "&7Applies to: Netherite tools/armor"
+
+dust:
+  tiers:
+    stone:
+      material: GLOWSTONE_DUST
+      boost-per-item: 0.01
+      name: "&e{tier} Dust &7(+{rate} per item)"
+      lore:
+        - "&7Tier: {tier}"
+        - "&7Boost: {rate} per item"
+        - "&7Stack: {amount}"
+    iron:
+      material: IRON_NUGGET
+      boost-per-item: 0.02
+      name: "&f{tier} Dust &7(+{rate} per item)"
+      lore:
+        - "&7Tier: {tier}"
+        - "&7Boost: {rate} per item"
+        - "&7Stack: {amount}"
+    diamond:
+      material: DIAMOND
+      boost-per-item: 0.025
+      name: "&b{tier} Dust &7(+{rate} per item)"
+      lore:
+        - "&7Tier: {tier}"
+        - "&7Boost: {rate} per item"
+        - "&7Stack: {amount}"
+    netherite:
+      material: NETHERITE_SCRAP
+      boost-per-item: 0.03
+      name: "&6{tier} Dust &7(+{rate} per item)"
+      lore:
+        - "&7Tier: {tier}"
+        - "&7Boost: {rate} per item"
+        - "&7Stack: {amount}"

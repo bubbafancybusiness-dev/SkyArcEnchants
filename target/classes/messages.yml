@@ -1,0 +1,45 @@
+no-permission: "&cYou don't have permission to do that."
+player-not-found: "&cPlayer not found."
+given-gem: "&aGave {amount}x unexamined {tier} gem to {player}."
+given-dust: "&aGave {amount}x {tier} dust (+{rate}% per item) to {player}."
+invalid-rate: "&cRate must be between 1 and 3 percent."
+invalid-amount: "&cAmount must be a positive integer."
+missing-skyarc: "&cSkyArcFarming plugin not found - Arcane Harvest will not work."
+
+not-enough-levels: "&cYou need {amount} levels to perform this action."
+
+examined-success: "&aGem(s) examined! Check your inventory."
+examined-success-inventory-full: "&eYour inventory was full; examined gem(s) were dropped on the ground."
+examine-empty: "&cNo unexamined gems in the input slots."
+
+glowstone-info: "&ePlace enchants and dust in the Examine/Apply GUIs to boost chance."
+dust-applied: "&aApplied dust to the gem. New success chance shown."
+dust-wrong-tier: "&cThat dust does not match the gem's tier."
+dust-wrong-tier-slot: "&cThe dust in the dust slot does not match the gem's tier and was not applied."
+apply-missing: "&cYou must place gear and an examined gem."
+apply-not-examined: "&cThat gem is not examined."
+apply-wrong-item: "&cThis enchant cannot be applied to that item (type/tier mismatch)."
+apply-success: "&aEnchantment applied successfully!"
+apply-fail: "&cEnchantment failed! Gem was consumed."
+apply-needs-higher: "&cYou must use a higher-level gem than the one already applied (current: {current})."
+
+boost-no-gem: "&cPlace an examined gem in the top-middle slot first."
+boost-no-dust: "&cPlace dust in the middle row to boost the gem."
+boost-invalid-stack: "&cDust slots only accept single items (no stacks)."
+boost-wrong-tier: "&cThe dust must match the gem's tier; no boost applied."
+boost-applied: "&aDust applied. New success chance shown on the gem."
+
+remove-missing: "&cPlace gear to remove enchant."
+remove-none: "&cNo SkyArc enchant found on that item."
+remove-result-occupied: "&cClear the result slot before removing an enchant."
+remove-success: "&aRemoved enchant and created an enchant gem."
+
+tinkerer.started: "&aTinkering started; check the right-side results."
+tinkerer.no-input: "&cPlace examined gems on the left to tinker."
+tinkerer.success: "&aTinkering succeeded! You received dust."
+tinkerer.failed: "&cTinkering failed; you received a failed dust."
+tinkerer.error: "&cCould not create dust item."
+
+not-replantable: "&cThis item cannot be planted."
+
+unknown-error: "&cAn unknown error occurred. Check server logs."

@@ -1,0 +1,105 @@
+settings:
+  main-gui:
+    title: "&6SkyArc Forge"
+    size: 27
+
+  examine-gui:
+    title: "&aExamine Enchantment"
+    size: 27
+    input-slots: [10, 11, 12, 13, 14, 15, 16]
+    confirm-slot: 22
+    book-slot: 49
+    back-slot: 26
+    book-description:
+      - "&7Put unexamined gems in the left area to examine them."
+      - "&7Each input slot accepts only a single unexamined gem."
+
+  apply-gui:
+    title: "&bApply Enchantment"
+    size: 27
+    gem-slot: 0
+    gear-slot: 8
+    result-slot: 13
+    confirm-slot: 22
+    book-slot: 18
+    back-slot: 26
+    book-description:
+      - "&7Place an examined gem (left) and target gear (right)."
+      - "&7Click the green pane to attempt the apply."
+
+  boost-gui:
+    title: "&eBoost Enchantment"
+    size: 27
+    gem-slot: 4
+    dust-slots: [11, 12, 13, 14, 15]
+    confirm-slot: 22
+    book-slot: 18
+    back-slot: 26
+    book-description:
+      - "&7Place the examined gem in the top-middle and dust in the middle row."
+      - "&7Click the green pane to apply the dust."
+
+  remove-gui:
+    title: "&cRemove Enchantment"
+    size: 27
+    gear-slot: 4
+    result-slot: 13
+    confirm-slot: 22
+    book-slot: 18
+    back-slot: 26
+    gem-chance: 1.0
+    book-description:
+      - "&7Place gear in the top-middle and click the green pane to remove a random SkyArc enchant."
+
+  tinkerer:
+    title: "&6Tinkerer"
+    size: 54
+    confirm-slot: 0
+    confirm-material: "LIME_STAINED_GLASS_PANE"
+    confirm-name: "&aTinker"
+    input-slots: [9, 18, 27, 36, 45]
+    output-slots: [8, 17, 26, 35, 44, 53]
+    book-slot: 49
+    back-slot: 26
+    result-success-chance: 0.80
+    min-rate: 0.01
+    max-rate: 0.03
+    failed-material: RED_STAINED_GLASS_PANE
+    failed-name: "&cFailed Dust"
+    result-item:
+      material: PAPER
+      name: "&eTinkered Result"
+      lore:
+        - "&7Right-click to resolve into dust or failed dust."
+        - "&7Tier: {tier}"
+    book-description:
+      - "&7Place examined gems on the left; click Tinker to produce results on the right."
+
+  costs:
+    examine: 1
+    apply: 5
+    remove: 8
+
+gui-items:
+  enchantment-table:
+    material: ENCHANTING_TABLE
+    slot: 11
+    name: "&dExamine"
+  glowstone:
+    material: GLOWSTONE
+    slot: 13
+    name: "&eBoost"
+  cauldron:
+    material: CAULDRON
+    slot: 15
+    name: "&cRemove Enchant"
+  anvil:
+    material: ANVIL
+    slot: 14
+    name: "&6Apply Enchant"
+  book:
+    material: WRITTEN_BOOK
+    slot: 22
+    name: "&fForge Book"
+    lore:
+      - "&7Open the forge to use Examine / Apply / Boost / Remove / Tinkerer"

@@ -1,0 +1,37 @@
+name: SkyArcEnchants
+main: dev.bubbafancybusiness.skyarc.SkyArcEnchants
+version: 1.0.0
+api-version: 1.20
+author: bubbafancybusiness
+
+commands:
+  tinkerer:
+    description: Open the Tinkerer GUI
+    usage: /tinkerer
+    permission: skyarc.tinkerer
+  forge:
+    description: Open the SkyArc Forge GUI
+    usage: /forge
+    permission: skyarc.forge
+  enchant:
+    description: Admin enchant utilities (give/list)
+    usage: /enchant
+    permission: skyarc.admin
+  skyarc:
+    description: SkyArc debug commands (inspect/give)
+    usage: /skyarc
+    permission: skyarc.debug
+
+permissions:
+  skyarc.tinkerer:
+    description: Allows opening the tinkerer GUI
+    default: true
+  skyarc.forge:
+    description: Allows opening the main forge GUI
+    default: true
+  skyarc.admin:
+    description: Admin SkyArc commands (give enchant/dust)
+    default: op
+  skyarc.debug:
+    description: Debug commands
+    default: op
